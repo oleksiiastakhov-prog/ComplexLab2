@@ -1,0 +1,10 @@
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\bin\Debug\ComplexDemo.exe.config
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\bin\Debug\ComplexDemo.exe
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\bin\Debug\ComplexDemo.pdb
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\bin\Debug\ComplexLibrary.dll
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\bin\Debug\ComplexLibrary.pdb
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\obj\Debug\ComplexDemo.csproj.AssemblyReference.cache
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\obj\Debug\ComplexDemo.csproj.CoreCompileInputs.cache
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\obj\Debug\ComplexD.72F98F8D.Up2Date
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\obj\Debug\ComplexDemo.exe
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexDemo\obj\Debug\ComplexDemo.pdb

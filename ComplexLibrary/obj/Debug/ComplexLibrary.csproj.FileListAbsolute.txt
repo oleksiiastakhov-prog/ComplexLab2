@@ -1,0 +1,6 @@
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\bin\Debug\ComplexLibrary.dll
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\bin\Debug\ComplexLibrary.pdb
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\obj\Debug\ComplexLibrary.csproj.AssemblyReference.cache
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\obj\Debug\ComplexLibrary.csproj.CoreCompileInputs.cache
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\obj\Debug\ComplexLibrary.dll
+C:\Users\alexa\Desktop\C#\ComplexLab2\ComplexLibrary\obj\Debug\ComplexLibrary.pdb
